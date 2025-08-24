@@ -3,7 +3,7 @@ Welcome to the BondPySQL wiki!
 
 
 ## Table of Contents, *The Map of Love in SQL*    
-### 💘 *First dates with Databases*
+[[💘 First dates with Databases]]   
 1.1 💎 ***Laying the foundation for a strong relationship***  
  🔹️ What is a DB ?  
  🔹️ Types of Data : Structured, Semi-structured, Unstructured  
@@ -26,7 +26,7 @@ Welcome to the BondPySQL wiki!
  🔹️ Key Features : ACID, Scalability, Security  
  🔹️ Popular DBMS *players* (PostgreSQL, MySQL, Oracle, SQL Server…)  
 
-### 💘 Modeling *love* : ER Model & Relationships  
+[[💘 ER Model & Relationships]]   
 2.1 💎 **Tables, Rows, and Columns,** ***Our couple’s portrait in data format***  
  🔹️ Table structure (relation)  
  🔹️ Data Types of Columns  
@@ -53,7 +53,7 @@ Welcome to the BondPySQL wiki!
  🔹️ **Relationships & Cardinalities**, *one-to-one, one-to-many, many-to-many... the many ways love can connect us*  
  🔹️ Mapping **ER Diagrams** to Relational Schema : *turning your love story into a solid DB plan*     
 
-### 💘 SQL *love* Language
+[[💘 SQL love Language]]   
 3.1 💎 **Introduction and History**  
  🔹️ Origins and standardization of SQL, *how it became the love language of data*    
  🔹️ Dialects and Variants, *every DB has its own accent*  
@@ -74,7 +74,7 @@ Welcome to the BondPySQL wiki!
  🔹️ GRANT and REVOKE : *who’s allowed in your inner circle ?*  
  🔹️ Transactions: BEGIN, COMMIT, ROLLBACK... *promises you make and keep*   
 
-### 💘 Data Manipulation (DML), *Flirting with Data* : SELECT, INSERT, UPDATE & DELETE  🚬🍷   
+[[💘 Data Manipulation (DML) : SELECT, INSERT, UPDATE & DELETE  🚬🍷]]    
 4.1 💎 **SELECT: Simple and Advanced Queries,** ***The art of asking***  
  🔹️ Basic SELECT syntax  Basic SELECT syntax, *“Show me what you’ve got!”*  
  🔹️ Filtering with WHERE, *finding the one who matches your heart’s criteria*  
@@ -107,7 +107,7 @@ Welcome to the BondPySQL wiki!
  🔹️ Date/time functions, *marking special moments and anniversaries*   
  🔹️ Mathematical functions, *calculating love scores and compatibility*   
 
-### 💘 Table Structure and Management (DDL), *Building a love nest*    
+[[💘 Table Structure and Management (DDL)]]    
 5.1 💎 **CREATE TABLE: Table Creation,** ***The blueprint of togetherness***    
  🔹️ Syntax for creating tables, *laying the foundation*  
  🔹️ Defining columns & data types, *who brings what to the relationship*  
@@ -137,7 +137,7 @@ Welcome to the BondPySQL wiki!
  🔹️ **UNIQUE** & **CHECK** constraints, *no cheating, no crossing red lines*   
  🔹️ DEFAULT values and **NOT NULL** enforcement, *habits and commitments*    
 
-### 💘 Advanced Queries and SQL Functions, *Taking love to the next level*  
+[[💘 Advanced Queries and SQL Functions]]   
 6.1 💎 **Aggregate Functions,** ***Counting your blessings***  
  🔹️ **COUNT, SUM, AVG, MIN, MAX** : *measuring love in numbers*    
  🔹️ **GROUP BY**, *gathering loved ones into meaningful groups*   
@@ -177,7 +177,7 @@ Welcome to the BondPySQL wiki!
  🔹️ Stored procedures, *weekly date nights, morning coffees scripted*  
  🔹️ Pros and cons, *balance between automation and surprises*  
 
-### 💘 Transactions and Concurrency Control, *Committing to exclusivity or breaking up gracefully*   
+[[💘 Transactions and Concurrency Control]]    
 7.1 💎 **ACID Properties** 🫠 ***The pillars of a trustworthy relationship***  
  🔹️ **A**tomicity, *all or nothing execution*  
  🔹️ **C**onsistency, *maintaining DB integrity*     
@@ -202,7 +202,7 @@ Welcome to the BondPySQL wiki!
  🔹️ Deadlocks : detection and resolution, *both waiting for the other to make the first move* 💔   
  🔹️ Optimistic vs pessimistic concurrency, *trusting vs protecting your heart*   
 
-### 💘 Performance Optimization ⚡ *Keeping the spark alive* 
+[[💘 Performance Optimization ⚡]]   
 8.1 💎 **Query Execution Plans,** ***Reading the love letters carefully***   
  🔹️ Understanding EXPLAIN plans, *decoding what’s really going on*  
  🔹️ Spotting slow queries, *no one likes waiting forever for a text*    
@@ -224,7 +224,7 @@ Welcome to the BondPySQL wiki!
  🔹️ Subqueries vs joins, *choosing the right path to the heart*   
  🔹️ Caching and materialized views, *quick access to favorite memories*    
 
-### 💘 Security and DB Administration   
+[[💘 Security and DB Administration]]   
 9.1 💎 **User Management and Permissions 🛡️** ***Who gets the VIP access ?***    
  🔹️ Creating and managing users, *inviting the right people to your circle*    
  🔹️ Roles and privileges, *defining who can see and do what*    
