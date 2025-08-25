@@ -1,6 +1,4 @@
 
-# 💘 First Dates with Databases : *Laying the Foundation for Love*
-
 Choosing the right DBMS and model is like finding the right match : some love is structured, some is free, some is long-distance and some is distributed across the globe.
 
 ## 1.1 💎 Laying the Foundation for a Strong Relationship
