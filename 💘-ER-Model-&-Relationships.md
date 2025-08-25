@@ -1,6 +1,4 @@
 
-# 💘 ER Model & Relationships  
-
 ## 2.1 💎 **Tables, Rows and Columns**   
 
 🔹️ Table structure (relation) 
