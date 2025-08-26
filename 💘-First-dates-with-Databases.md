@@ -32,8 +32,8 @@ Ex : Searching “all soulmates older than 21” in 1 million rows
 🔹 **The Language of Love (DB Edition)**  
 * **Database** : Collection of data = your ❤️  
 * **DBMS (Database Management System)** : Software that manages databases and allows interaction with the data = the cupid who manages everything 🏹  
-* **Schema** : Structure describing how data is organized (tables, columns, types). Ex : *Users(id INT, name VARCHAR)*   
-* **Instance** : The actual data stored in the DB at a given moment. Ex : Row → *(1, "Adam")*  
+* **Schema** 🏛️ : Structure describing how data is organized (tables, columns, types). Ex : *Users(id INT, name VARCHAR)*   
+* **Instance** 📸 : The actual data stored in the DB at a given moment. Ex : Row → *(1, "Adam")*  
 
 🔹 **Available Models**
 * **Relational** : Tables with rows/columns, relationships via keys (most popular)  
