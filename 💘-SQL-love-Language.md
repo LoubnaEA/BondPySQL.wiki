@@ -1,0 +1,136 @@
+# 💘 SQL love Language
+
+## 3.1 💎 **Introduction and History**
+**Dialects = accents** (MySQL, PostgreSQL, Oracle)  
+
+## 3.2 💎**DDL (Defining the relationship 💍Tables & Constraints)**  
+**CREATE** = building a nest 🏡  
+**ALTER** = adapting as love grows 🌱  
+**DROP** = breaking up 💔  
+**CONSTRAINTS** = healthy boundaries 🚧  
+
+```sql
+-- Creating the soulmate table with classic romance constraints
+CREATE TABLE soulmate (
+    id SERIAL PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    income_eur INT CHECK (income_eur >= 0),
+    eye_color VARCHAR(20) NOT NULL,
+    height_cm INT CHECK (height_cm >= 100),
+    kindness INT CHECK (kindness BETWEEN 1 AND 10),
+    generosity INT CHECK (generosity BETWEEN 1 AND 10),
+    commitment_level INT DEFAULT 5 CHECK (commitment_level BETWEEN 1 AND 10),
+    ghosting_history INT DEFAULT 0 CHECK (ghosting_history >= 0),
+    UNIQUE (name),
+    CHECK (commitment_level >= 3)
+);
+
+-- Alter table to add a sarcastic “sarcasm_level” column
+ALTER TABLE soulmate
+ADD COLUMN sarcasm_level INT DEFAULT 5 CHECK (sarcasm_level BETWEEN 1 AND 10);
+
+-- Dropping the "punctuality" column, who cares about being on time ?
+ALTER TABLE soulmate
+DROP COLUMN IF EXISTS punctuality;
+
+```
+
+
+## 3.2 💎 **DML** 
+**SELECT** = asking what’s on their mind 🧐  
+**INSERT** = welcoming someone new 🌟  
+**UPDATE** = evolving together 🌸  
+**DELETE** = letting go 🕊️  
+
+### **SELECT**
+
+```sql
+-- Looking for a soulmate with high income, green eyes, tall… but kindness ?
+SELECT *
+FROM soulmate
+WHERE income_eur >= 150000
+  AND eye_color = 'green'
+  AND height_cm >= 180
+ORDER BY kindness ASC;  -- We all know kindness is overrated
+
+-- Searching for a partner with perfect job, six-pack abs, model looks... but punctuality ? 
+SELECT *
+FROM soulmate
+WHERE job_stability = 'secure'
+  AND fitness_level >= 8
+  AND attractiveness >= 9
+ORDER BY punctuality DESC;  -- Just kidding, show up whenever !
+
+-- Dream partner must be tall, rich and have perfect smile :D
+SELECT *
+FROM soulmate
+WHERE height_cm >= 185
+  AND income_eur >= 200000
+  AND dental_health = 'perfect'
+ORDER BY punctuality ASC;   -- Better be late, but looking good !
+
+```
+
+### **INSERT, UPDATE, DELETE**  
+
+```sql
+-- INSERT: Adding a new “perfect but emotionally unavailable” candidate
+INSERT INTO soulmate (name, income_eur, eye_color, height_cm, kindness, commitment_level)
+VALUES ('Leonardo', 300000, 'blue', 185, 2, 3);
+
+-- Update sarcasm for low commitment folks
+UPDATE soulmate
+SET sarcasm_level = sarcasm_level + 3
+WHERE commitment_level < 4;
+
+-- Delete serial ghosters who never apologize
+DELETE FROM soulmate
+WHERE ghosting_history > 3
+  AND commitment_level < 4;
+
+```
+
+
+## 3.3 💎 **DCL & TCL (🤝Permissions & Roles)** 
+**GRANT**/**REVOKE** = who gets the keys 🔑  
+**TRANSACTIONS** = promises: **BEGIN** 💭, **COMMIT** ✅, **ROLLBACK** ❌  
+
+
+```sql
+-- Grant “viewer” role to friends who just want to stalk your love life, no edits allowed  
+GRANT SELECT ON soulmate TO friend_viewer;
+
+-- Revoke “admin” rights from that ex who got too curious about your dates  
+REVOKE ALL PRIVILEGES ON soulmate FROM ex_admin;
+
+-- Create a role for “trusted confidants” who can update your love data  
+CREATE ROLE trusted_confidant;
+
+-- Give them UPDATE permissions but no DELETE !  
+GRANT UPDATE ON soulmate TO trusted_confidant;
+
+```
+
+```sql
+BEGIN TRANSACTION;
+
+-- Trying to upgrade commitment level after a romantic apology
+UPDATE soulmate
+SET commitment_level = 8
+WHERE name = 'Rudolph';
+
+-- 😤 They ghosted again : rollback the upgrade !
+ROLLBACK;
+
+-- Start fresh and commit a new honest commitment
+BEGIN TRANSACTION;
+
+UPDATE soulmate
+SET commitment_level = 9
+WHERE name = 'Rudolph';
+
+COMMIT;
+
+```
+
+---
