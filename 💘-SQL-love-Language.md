@@ -1,13 +1,15 @@
 # 💘 SQL love Language
 
-## 3.1 💎 **Introduction and History**
-**Dialects = accents** (MySQL, PostgreSQL, Oracle)  
+## 3.1 💎 **Introduction and History**  
+🔹️ Origins and standardization of SQL, how it became the love language of data  
+🔹️ Dialects and Variants, every DB has its own accent  
+Dialects = accents (MySQL, PostgreSQL, Oracle)  
 
-## 3.2 💎**DDL (Defining the relationship 💍Tables & Constraints)**  
-**CREATE** = building a nest 🏡  
-**ALTER** = adapting as love grows 🌱  
-**DROP** = breaking up 💔  
-**CONSTRAINTS** = healthy boundaries 🚧  
+## 3.2 💎 **DDL** (Data Definition Language), Defining the relationship 💍Tables & Constraints
+🔹️ **CREATE**, making new TABLEs, INDEXes, VIEWs = building a nest 🏡  
+🔹️ **ALTER**, tweaking the setup as interest evolves = adapting as love grows 🌱  
+🔹️ **DROP**, sometimes, breaking up cleanly = breaking up 💔  
+🔹️ Defining CONSTRAINTs, setting boundaries to keep things healthy = healthy boundaries 🚧  
 
 ```sql
 -- Creating the soulmate table with classic romance constraints
@@ -36,13 +38,13 @@ DROP COLUMN IF EXISTS punctuality;
 ```
 
 
-## 3.2 💎 **DML** 
-**SELECT** = asking what’s on their mind 🧐  
-**INSERT** = welcoming someone new 🌟  
-**UPDATE** = evolving together 🌸  
-**DELETE** = letting go 🕊️  
+## 3.3 💎 DML (Data Manipulation Language), Flirting with data 🚬🍷  
+🔹️ **SELECT**, asking for what you want 🧐  
+🔹️ **INSERT**, adding new love interests (or data rows) 🌟  
+🔹️ **UPDATE**, changing details as feelings grow 🌸  
+🔹️ **DELETE**, letting go when it’s time 🕊️  
 
-### **SELECT**
+### **SELECT** 🧐 
 
 ```sql
 -- Looking for a soulmate with high income, green eyes, tall… but kindness ?
@@ -71,7 +73,9 @@ ORDER BY punctuality ASC;   -- Better be late, but looking good !
 
 ```
 
-### **INSERT, UPDATE, DELETE**  
+### **INSERT** = welcoming someone new 🌟  
+### **UPDATE** = evolving together 🌸  
+### **DELETE** = letting go 🕊️  
 
 ```sql
 -- INSERT: Adding a new “perfect but emotionally unavailable” candidate
@@ -91,9 +95,9 @@ WHERE ghosting_history > 3
 ```
 
 
-## 3.3 💎 **DCL & TCL (🤝Permissions & Roles)** 
-**GRANT**/**REVOKE** = who gets the keys 🔑  
-**TRANSACTIONS** = promises: **BEGIN** 💭, **COMMIT** ✅, **ROLLBACK** ❌  
+## 3.4 💎 DCL (Data Control Language) & TCL (Transaction Control Language) 🤝 Managing permissions & roles  
+🔹️ **GRANT** and **REVOKE** : *who’s allowed in your inner circle ?*  
+🔹️ **Transactions** : BEGIN, COMMIT, ROLLBACK...  
 
 
 ```sql
@@ -133,4 +137,3 @@ COMMIT;
 
 ```
 
----
