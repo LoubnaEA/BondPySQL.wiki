@@ -1,11 +1,10 @@
-# 💘 SQL love Language
 
-## 3.1 💎 **Introduction and History**  
+## 3.1 💎 **Introduction**  
 🔹️ Origins and standardization of SQL, how it became the love language of data  
 🔹️ Dialects and Variants, every DB has its own accent  
 Dialects = accents (MySQL, PostgreSQL, Oracle)  
 
-## 3.2 💎 **DDL** (Data Definition Language), Defining the relationship 💍Tables & Constraints
+## 3.2 💎 **DDL** (Data Definition Language), Tables & Constraints
 🔹️ **CREATE**, making new TABLEs, INDEXes, VIEWs = building a nest 🏡  
 🔹️ **ALTER**, tweaking the setup as interest evolves = adapting as love grows 🌱  
 🔹️ **DROP**, sometimes, breaking up cleanly = breaking up 💔  
@@ -37,14 +36,9 @@ DROP COLUMN IF EXISTS punctuality;
 
 ```
 
-
 ## 3.3 💎 DML (Data Manipulation Language), Flirting with data 🚬🍷  
-🔹️ **SELECT**, asking for what you want 🧐  
-🔹️ **INSERT**, adding new love interests (or data rows) 🌟  
-🔹️ **UPDATE**, changing details as feelings grow 🌸  
-🔹️ **DELETE**, letting go when it’s time 🕊️  
 
-### **SELECT** 🧐 
+🔹️ **SELECT**, asking for what you want
 
 ```sql
 -- Looking for a soulmate with high income, green eyes, tall… but kindness ?
@@ -72,21 +66,21 @@ WHERE height_cm >= 185
 ORDER BY punctuality ASC;   -- Better be late, but looking good !
 
 ```
-
-### **INSERT** = welcoming someone new 🌟  
-### **UPDATE** = evolving together 🌸  
-### **DELETE** = letting go 🕊️  
-
+🔹️ **INSERT**, welcoming someone new (or data rows) 🌟  
 ```sql
 -- INSERT: Adding a new “perfect but emotionally unavailable” candidate
 INSERT INTO soulmate (name, income_eur, eye_color, height_cm, kindness, commitment_level)
 VALUES ('Leonardo', 300000, 'blue', 185, 2, 3);
-
+```
+🔹️ **UPDATE**, changing details as feelings grow 🌸 
+```sql
 -- Update sarcasm for low commitment folks
 UPDATE soulmate
 SET sarcasm_level = sarcasm_level + 3
 WHERE commitment_level < 4;
-
+```
+🔹️ **DELETE**, letting go 🕊️  
+```sql
 -- Delete serial ghosters who never apologize
 DELETE FROM soulmate
 WHERE ghosting_history > 3
@@ -94,12 +88,8 @@ WHERE ghosting_history > 3
 
 ```
 
-
 ## 3.4 💎 DCL (Data Control Language) & TCL (Transaction Control Language) 🤝 Managing permissions & roles  
 🔹️ **GRANT** and **REVOKE** : *who’s allowed in your inner circle ?*  
-🔹️ **Transactions** : BEGIN, COMMIT, ROLLBACK...  
-
-
 ```sql
 -- Grant “viewer” role to friends who just want to stalk your love life, no edits allowed  
 GRANT SELECT ON soulmate TO friend_viewer;
@@ -114,7 +104,7 @@ CREATE ROLE trusted_confidant;
 GRANT UPDATE ON soulmate TO trusted_confidant;
 
 ```
-
+🔹️ **Transactions** : BEGIN, COMMIT, ROLLBACK... 
 ```sql
 BEGIN TRANSACTION;
 
