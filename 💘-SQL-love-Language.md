@@ -1,8 +1,12 @@
 
 ## 3.1 💎 **Introduction**  
-🔹️ Origins and standardization of SQL, how it became the love language of data  
-🔹️ Dialects and Variants, every DB has its own accent  
-Dialects = accents (MySQL, PostgreSQL, Oracle)  
+🔹️ Origins and standardization of SQL, how it became the love language of data    
+SQL (**Structured Query Language**) is a programming language used to interact with relational DBs 💌  
+Developed in the 1970s to help people communicate with data in a clear, structured way  
+
+🔹️ Dialects and Variants    
+Each DBMS has its accent : **💨 MySQL**, sweet and fast, **🎨 PostgreSQL**, elegant and precise, **🏛️ SQL Server**, classic and strong    
+Despite differences, the core language, SQL, is universal 
 
 ## 3.2 💎 **DDL** (Data Definition Language), Tables & Constraints
 🔹️ **CREATE**, making new TABLEs, INDEXes, VIEWs = building a nest 🏡  
