@@ -1,12 +1,10 @@
 
-## 3.1 💎 **Introduction**  
-🔹️ Origins and standardization of SQL, how it became the love language of data    
+## 3.1 💎 **Introduction**   
 SQL (**Structured Query Language**) is a programming language used to interact with relational DBs 💌  
 Developed in the 1970s to help people communicate with data in a clear, structured way  
-
-🔹️ Dialects and Variants    
+   
 Each DBMS has its accent : **💨 MySQL**, sweet and fast, **🎨 PostgreSQL**, elegant and precise, **🏛️ SQL Server**, classic and strong    
-Despite differences, the core language, SQL, is universal 
+Despite differences, the core language, **SQL**, is universal 
 
 ## 3.2 💎 **DDL** (Data Definition Language), Tables & Constraints
 🔹️ **CREATE**, making new TABLEs, INDEXes, VIEWs = building a nest 🏡  
@@ -30,10 +28,14 @@ CREATE TABLE soulmate (
     CHECK (commitment_level >= 3)
 );
 
+```
+```sql
 -- Alter table to add a sarcastic “sarcasm_level” column
 ALTER TABLE soulmate
 ADD COLUMN sarcasm_level INT DEFAULT 5 CHECK (sarcasm_level BETWEEN 1 AND 10);
 
+```
+```sql
 -- Dropping the "punctuality" column, who cares about being on time ?
 ALTER TABLE soulmate
 DROP COLUMN IF EXISTS punctuality;
