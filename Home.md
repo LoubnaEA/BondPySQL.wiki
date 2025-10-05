@@ -24,7 +24,7 @@ Welcome to the BondPySQL wiki!
  🔹️ Main Components of a DBMS, *the vital organs of a data relationship*   
  🔹️ Types of DBMS : Centralized, Distributed, Open Source, Commercial  
  🔹️ Key Features : ACID, Scalability, Security  
- 🔹️ Popular DBMS *players* (PostgreSQL, MySQL, Oracle, SQL Server…)  
+ 🔹️ Popular DBMS *players*  
 
 [[💘 ER Model & Relationships]]   
 2.1 💎 **Tables, Rows and Columns**  
@@ -54,9 +54,7 @@ Welcome to the BondPySQL wiki!
  🔹️ Mapping **ER Diagrams** to Relational Schema : *turning love stories into a solid DB plan*     
 
 [[💘 SQL love Language]]   
-3.1 💎 **Introduction and History**  
- 🔹️ Origins and standardization of SQL, *how it became the love language of data*    
- 🔹️ Dialects and Variants, *every DB has its own accent*  
+3.1 💎 **Introduction**  
 
 3.2 💎 **DDL (Data Definition Language),** ***Setting up the stage***   
  🔹️ **CREATE**, making new TABLEs, INDEXes, VIEWs   
