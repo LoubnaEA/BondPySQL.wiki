@@ -13,8 +13,8 @@ Each **column** = a charming detail about someone (name, age, ...)
 ```sql
 Table Lovers:
 | ID | Name   | Age | Status   | Income (€) | Bodycount |
-| 1  | Romeo  | 16  | Single   | 1500       | 1         |
-| 2  | Juliet | 14  | Single   | 2000       | 1         |
+| 1  | Romeo  | 16  | Single   | 1500       | 1         | ← row 1
+| 2  | Juliet | 14  | Single   | 2000       | 1         | ← row 2
 ```
 
 ### 🔹 **Types of Data**
@@ -109,15 +109,45 @@ Ex : When you `SELECT * FROM soulmates`, the query processor optimizes how to fe
 * **Open Source** : Free *love*, community-driven (PostgreSQL, MySQL)  
 * **Commercial** : Paid, enterprise features (Oracle, SQL Server)  
 
-### 🔹 **Key Features**  
-* **ACID** : Ensures reliability (transactions), **Atomicity, Consistency, Isolation, Durability**     
-* **Scalability** : Handles growing data/users  
-* **Security** : Access control, encryption 🔐  
-Ex : Banking systems require ACID (transfer = debit + credit, both must succeed)  
+
+### 🔹 **Key Features of a DBMS**  
+A **Database Management System** provides essential features that make data handling reliable, secure and efficient.  
+Each feature ensures that the data remains accurate, accessible and protected.  
+
+#### ACID Properties, The Foundation of Reliable Transactions
+A set of rules that ensure reliable, safe and consistent data management even in complex systems.
+- **Atomicity**, All or nothing    
+  Every transaction is treated as a single unit.  
+  If one part fails, the entire transaction is rolled back.  
+- **Consistency**, Data must stay valid  
+  After each transaction, the DB must remain in a valid state, respecting all rules and constraints.  
+  **Ex** : You can’t insert a record with a negative age if the schema forbids it.
+- **Isolation**, No conflicts between users  
+  When multiple users modify data at the same time, their transactions don’t interfere.  
+- **Durability**, Data survives crashes  
+  Once a transaction is completed, it remains saved even after a system failure.  
+ 
+#### **Scalability**, Growing Without Breaking  
+Scalability means the DBMS can handle increasing amounts of data, users or requests without losing performance.  
+- **Vertical scaling** : Add more power to a single server (CPU, RAM).  
+- **Horizontal scaling** : Add more servers and distribute the data across them.  
+
+#### **Security** 🔐 Protecting Your Data    
+A DBMS provides mechanisms to keep data safe from unauthorized access.
+- **Authentication** : Confirms who you are (username and password).  
+- **Authorization** : Controls what actions you can perform (read, write, delete).  
+- **Encryption** : Converts data into a secure format unreadable without a key.
+
+#### **Backup & Recovery**, Saving You from Disaster
+Failures can happen. A DBMS must be able to **restore lost or corrupted data**.  
+- **Backup** : Creates periodic copies of the DB.  
+- **Recovery** : Restores the DB from the last valid backup.  
+**Ex** : If a server fails overnight, the DBMS reloads the most recent backup to prevent permanent data loss.
+
 
 ### 🔹 **Popular DBMS Players** 🏆  
-* **PostgreSQL** : Advanced open-source, great for complex queries  
-* **MySQL** : Widely used, especially for web apps  
-* **Oracle DB** : Enterprise-level, very powerful (but costly)  
-* **SQL Server** : Microsoft’s solution, well integrated with Windows ecosystem  
+* **PostgreSQL** : Advanced open-source, great for complex queries.  
+* **MySQL** : Widely used, especially for web apps.  
+* **Oracle DB** : Enterprise-level, very powerful (but costly).  
+* **SQL Server** : Microsoft’s solution, well integrated with Windows ecosystem.  
 
