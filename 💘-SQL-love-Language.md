@@ -133,3 +133,18 @@ COMMIT;
 
 ```
 
+### Summary Table
+
+| Command                     | Category | Purpose                                |  
+|-----------------------------|----------|----------------------------------------|  
+| CREATE                      | DDL      | Build new tables or database objects   |  
+| ALTER                       | DDL      | Modify table structure                 | 
+| DROP                        | DDL      | Remove tables or DBs                   |  
+| SELECT                      | DML      | Query and view data                    |  
+| INSERT                      | DML      | Add new rows                           |   
+| UPDATE                      | DML      | Modify existing rows                   |   
+| DELETE                      | DML      | Remove rows                            |   
+| GRANT                       | DCL      | Give permissions                       |   
+| REVOKE                      | DCL      | Remove permissions                     |  
+| BEGIN / COMMIT / ROLLBACK   | TCL      | Execute safe grouped changes           |   
+
