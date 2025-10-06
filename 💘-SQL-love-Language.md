@@ -133,6 +133,30 @@ COMMIT;
 
 ```
 
+### SQL Commands, Definitions
+`CREATE` command is used to define and create a new DB object, such as a table, view, or index.  
+It establishes the structure where data can be stored and enforces any constraints defined at creation.  
+`ALTER` command is used to modify the structure of an existing DB object.  
+This can include adding or removing columns, changing data types, or updating constraints, without affecting the existing data.  
+`DROP` command is used to remove a DB object entirely.  
+This includes deleting all data contained within the object, and the action is permanent.  
+`SELECT` command is used to retrieve data from one or more tables.   
+It allows filtering, sorting and specifying the columns to return, enabling users to query the DB for specific information.  
+`INSERT` command is used to add new rows to a table.  
+All constraints and data types defined in the table must be respected to maintain data integrity.  
+`UPDATE` command is used to modify existing rows in a table.  
+It allows changing one or more columns for rows that meet a specified condition.  
+`DELETE` command is used to remove rows from a table.   
+Only the data is deleted, while the table structure remains intact.  
+`GRANT` command is used to provide specific privileges to users or roles.  
+These privileges control access to DB objects and define what actions a user can perform.  
+`REVOKE` command is used to remove previously granted privileges from users or roles, restricting their ability to perform certain actions on DB objects.  
+BEGIN / COMMIT / ROLLBACK, These commands are used to manage transactions.  
+`BEGIN` starts a new transaction, grouping a set of operations into a single unit.    
+`COMMIT` permanently saves all changes made within the transaction.    
+`ROLLBACK` undoes all changes made since the transaction began, ensuring data consistency and reliability.  
+
+
 ### Summary Table
 
 | Command                     | Category | Purpose                                |  
