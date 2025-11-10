@@ -1,12 +1,12 @@
 
-## 3.1 💎 **Introduction**   
+## 3.1 **Introduction**   
 SQL (**Structured Query Language**) is a programming language used to interact with relational DBs 💌  
 Developed in the 1970s to help people communicate with data in a clear, structured way  
    
 Each DBMS has its accent : **💨 MySQL**, sweet and fast, **🎨 PostgreSQL**, elegant and precise, **🏛️ SQL Server**, classic and strong    
 Despite differences, the core language, **SQL**, is universal 
 
-## 3.2 💎 **DDL** (Data Definition Language), Tables & Constraints
+## 3.2 **DDL** (Data Definition Language), Tables & Constraints
 🔹️ **CREATE**, making new TABLEs, INDEXes, VIEWs = building a nest 🏡  
 🔹️ **ALTER**, tweaking the setup as interest evolves = adapting as love grows 🌱  
 🔹️ **DROP**, sometimes, breaking up cleanly = breaking up 💔  
@@ -42,7 +42,7 @@ DROP COLUMN IF EXISTS punctuality;
 
 ```
 
-## 3.3 💎 DML (Data Manipulation Language), Flirting with data 🚬🍷  
+## 3.3 DML (Data Manipulation Language), Flirting with data 🚬🍷  
 
 🔹️ **SELECT**, asking for what you want
 
@@ -94,7 +94,7 @@ WHERE ghosting_history > 3
 
 ```
 
-## 3.4 💎 DCL (Data Control Language) & TCL (Transaction Control Language) 🤝 Managing permissions & roles  
+## 3.4 DCL (Data Control Language) & TCL (Transaction Control Language) 🤝 Managing permissions & roles  
 🔹️ **GRANT** and **REVOKE** : *who’s allowed in your inner circle ?*  
 ```sql
 -- Grant “viewer” role to friends who just want to stalk your love life, no edits allowed  
@@ -134,30 +134,29 @@ COMMIT;
 ```
 
 ### SQL Commands, Definitions
-`CREATE` command is used to define and create a new DB object, such as a table, view, or index.  
+`CREATE` define and create a new DB object, such as a table, view, or index.  
 It establishes the structure where data can be stored and enforces any constraints defined at creation.  
-`ALTER` command is used to modify the structure of an existing DB object.  
+`ALTER` modify the structure of an existing DB object.  
 This can include adding or removing columns, changing data types, or updating constraints, without affecting the existing data.  
-`DROP` command is used to remove a DB object entirely.  
-This includes deleting all data contained within the object, and the action is permanent.  
-`SELECT` command is used to retrieve data from one or more tables.   
+`DROP` remove a DB object entirely.  
+This includes deleting all data contained within the object and the action is permanent.  
+`SELECT` retrieve data from one or more tables.   
 It allows filtering, sorting and specifying the columns to return, enabling users to query the DB for specific information.  
-`INSERT` command is used to add new rows to a table.  
+`INSERT` add new rows to a table.  
 All constraints and data types defined in the table must be respected to maintain data integrity.  
-`UPDATE` command is used to modify existing rows in a table.  
+`UPDATE` modify existing rows in a table.  
 It allows changing one or more columns for rows that meet a specified condition.  
-`DELETE` command is used to remove rows from a table.   
+`DELETE` remove rows from a table.   
 Only the data is deleted, while the table structure remains intact.  
-`GRANT` command is used to provide specific privileges to users or roles.  
+`GRANT` provide specific privileges to users or roles.  
 These privileges control access to DB objects and define what actions a user can perform.  
-`REVOKE` command is used to remove previously granted privileges from users or roles, restricting their ability to perform certain actions on DB objects.  
+`REVOKE` remove previously granted privileges from users or roles, restricting their ability to perform certain actions on DB objects.  
 BEGIN / COMMIT / ROLLBACK, These commands are used to manage transactions.  
 `BEGIN` starts a new transaction, grouping a set of operations into a single unit.    
 `COMMIT` permanently saves all changes made within the transaction.    
 `ROLLBACK` undoes all changes made since the transaction began, ensuring data consistency and reliability.  
 
-
-### Summary Table
+### In short
 
 | Command                     | Category | Purpose                                |  
 |-----------------------------|----------|----------------------------------------|  
