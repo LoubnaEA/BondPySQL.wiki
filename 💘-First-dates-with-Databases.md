@@ -1,7 +1,7 @@
 
 Choosing the right DBMS and model is like finding the right match : some love is structured, some is free, some is long-distance and some is distributed across the globe.
 
-## 1.1 💎 Laying the Foundation for a Strong Relationship
+## 1.1 Laying the Foundation for a Strong Relationship
 
 ### 🔹️ **What is a DB?**  
 A **Database (DB)** is an structured collection of data stored electronically, designed for quick access, management and updating  
@@ -54,7 +54,7 @@ Ex : Row → *(1, "Adam")*
 * Multi-user access (many people can query simultaneously)  
 
 
-## 1.2 💎 Finding the One That Fits Your Style (Types of Databases)
+## 1.2 Finding the One That Fits Your Style (Types of Databases)
 
 ### 🔹 **Relational Databases,** ***Structured Love***  
 * Store data in tables (**rows** = records, **columns** = attributes)  
@@ -90,7 +90,7 @@ Ex : AWS RDS, Azure SQL Database
 * **DBaaS :** DB provided as a managed service in the cloud 🌥️  
 
 
-## 1.3 💎 Your Data’s Matchmaker, the DBMS
+## 1.3 Your Data’s Matchmaker, the DBMS
 
 ### 🔹 **Definition and Roles of a DBMS (Database Management Systems)**  
 Software that manages databases, allowing : **Storage, retrieval, modification, administration** (security, backups)    
