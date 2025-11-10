@@ -1,4 +1,4 @@
-## 2.1 💎 **Tables, Rows and Columns**   
+## 2.1 **Tables, Rows and Columns**   
 
 🔹️ Table structure (relation) 
 * A **table** (or relation) represents a collection of **entities**
@@ -93,7 +93,7 @@ The instance is the **day-to-day reality** of the relationship
 | **Instance** | The actual data at a given time        | Dynamic        | The reality      |
 
 
-## 2.2 💎 **Primary & Foreign Keys,** ***The one & only*** 🗝️     
+## 2.2 **Primary & Foreign Keys,** ***The one & only*** 🗝️     
 
 🔹️ **Primary 🗝️** (PK), *the one who makes you unique*    
 A **PK** is an unique identifier for a row
@@ -144,7 +144,7 @@ lover_id (FK → Lovers.lover_id)
 ❌ If you try to insert an_amour with `lover_id = 99` (nonexistent), the DB will reject it  
 
 
-## 2.3 💎 **Integrity Constraints,** ***Rules of engagement***  
+## 2.3 **Integrity Constraints,** ***Rules of engagement***  
 **Constraint :** A rule enforced on data to maintain integrity and consistency  
 
  🔹️ **NOT NULL** : *no ghosting allowed* 👻  
@@ -167,7 +167,7 @@ Sets default values for new entries → predictable behavior
 Status VARCHAR(20) DEFAULT 'Single'
 ```
 
-## 2.4 💎 **Normalization and Denormalization**     
+## 2.4 **Normalization and Denormalization**     
 
  🔹 Objectives of **Normalization**  
 Avoid duplicate data, reduce inconsistencies and make relationships easier to maintain
@@ -184,7 +184,7 @@ Avoid duplicate data, reduce inconsistencies and make relationships easier to ma
 Sometimes for **performance**, tables are combined → faster queries at the cost of **redundancy**
 
 
-## 2.5 💎 **Attributes, Relationships & more,** ***The little things that matter***  
+## 2.5 **Attributes, Relationships & more,** ***The little things that matter***  
 
  🔹️ **Attributes**, *those charming little quirks like `eye_color`, `humor`, `height`, `income` ... that make each entity unique*  
 Every **entity** has **attributes**. Querying feelings like :  
