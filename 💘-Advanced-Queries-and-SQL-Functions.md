@@ -15,7 +15,7 @@ SELECT COUNT(*) AS TotalLovers, AVG(Age) AS GoldenAge
 FROM Lovers;
 ````
 **COUNT(*)** counts all rows in the Lovers table  
-**AVG(Age)** calculates the average age of all lovers  
+**AVG(**Age**)** calculates the average age of all lovers  
 **AS** gives a friendly name to the result column  
 
 
