@@ -82,7 +82,7 @@ Dynamic → it changes as data is inserted, updated or deleted
 Ex : At this moment, the **Lovers** table might have :
   ```
   (1, Younes, 2025, 180, 'Brussels')
-  (2, Hedi, 2025, 180, 'Paris')
+  (2, Raphael, 2025, 180, 'Paris')
   ```
 Tomorrow, new rows may be added, changing the instance  
 The instance is the **day-to-day reality** of the relationship  
