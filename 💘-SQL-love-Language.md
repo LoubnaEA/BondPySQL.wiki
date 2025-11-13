@@ -134,40 +134,40 @@ COMMIT;
 ```
 
 ### SQL Commands, Definitions
-`CREATE` define and create a new DB object, such as a table, view, or index.  
+**`CREATE`** define and create a new DB object, such as a table, view, or index.  
 It establishes the structure where data can be stored and enforces any constraints defined at creation.  
-`ALTER` modify the structure of an existing DB object.  
+**`ALTER`** modify the structure of an existing DB object.  
 This can include adding or removing columns, changing data types, or updating constraints, without affecting the existing data.  
-`DROP` remove a DB object entirely.  
+**`DROP`** remove a DB object entirely.  
 This includes deleting all data contained within the object and the action is permanent.  
-`SELECT` retrieve data from one or more tables.   
+**`SELECT`** retrieve data from one or more tables.   
 It allows filtering, sorting and specifying the columns to return, enabling users to query the DB for specific information.  
-`INSERT` add new rows to a table.  
+**`INSERT`** add new rows to a table.  
 All constraints and data types defined in the table must be respected to maintain data integrity.  
-`UPDATE` modify existing rows in a table.  
+**`UPDATE`** modify existing rows in a table.  
 It allows changing one or more columns for rows that meet a specified condition.  
-`DELETE` remove rows from a table.   
+**`DELETE`** remove rows from a table.   
 Only the data is deleted, while the table structure remains intact.  
-`GRANT` provide specific privileges to users or roles.  
+**`GRANT`** provide specific privileges to users or roles.  
 These privileges control access to DB objects and define what actions a user can perform.  
-`REVOKE` remove previously granted privileges from users or roles, restricting their ability to perform certain actions on DB objects.  
-BEGIN / COMMIT / ROLLBACK, These commands are used to manage transactions.  
-`BEGIN` starts a new transaction, grouping a set of operations into a single unit.    
-`COMMIT` permanently saves all changes made within the transaction.    
-`ROLLBACK` undoes all changes made since the transaction began, ensuring data consistency and reliability.  
+**`REVOKE`** remove previously granted privileges from users or roles, restricting their ability to perform certain actions on DB objects.  
+**BEGIN** / **COMMIT** / **ROLLBACK**, These commands are used to manage transactions.  
+**`BEGIN`** starts a new transaction, grouping a set of operations into a single unit.    
+**`COMMIT`** permanently saves all changes made within the transaction.    
+**`ROLLBACK`** undoes all changes made since the transaction began, ensuring data consistency and reliability.  
 
 ### In short
 
-| Command                     | Category | Purpose                                |  
-|-----------------------------|----------|----------------------------------------|  
-| CREATE                      | DDL      | Build new tables or database objects   |  
-| ALTER                       | DDL      | Modify table structure                 | 
-| DROP                        | DDL      | Remove tables or DBs                   |  
-| SELECT                      | DML      | Query and view data                    |  
-| INSERT                      | DML      | Add new rows                           |   
-| UPDATE                      | DML      | Modify existing rows                   |   
-| DELETE                      | DML      | Remove rows                            |   
-| GRANT                       | DCL      | Give permissions                       |   
-| REVOKE                      | DCL      | Remove permissions                     |  
-| BEGIN / COMMIT / ROLLBACK   | TCL      | Execute safe grouped changes           |   
+| Command                              | Category              | Purpose                                |  
+|--------------------------------------|-----------------------|----------------------------------------|  
+| **CREATE**                           | **Data Definition Language**  | Build new tables or database objects   |  
+| **ALTER**                            | DDL                   | Modify table structure                 | 
+| **DROP**                             | DDL                   | Remove tables or DBs                   |  
+| **SELECT**                           | **Data Manipulation Language** | Query and view data                    |  
+| **INSERT**                           | DML                   | Add new rows                           |   
+| **UPDATE**                           | DML                   | Modify existing rows                   |   
+| **DELETE**                           | DML                   | Remove rows                            |   
+| **GRANT**                            | **Data Control Language**      | Give permissions                       |   
+| **REVOKE**                           | DCL                   | Remove permissions                     |  
+| **BEGIN** / **COMMIT** / **ROLLBACK**   | **Transaction Control Language**  | Execute safe grouped changes           |   
 
