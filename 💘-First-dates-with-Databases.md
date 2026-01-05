@@ -33,7 +33,7 @@ Ex : Searching “all soulmates older than 31” in 1 million rows.
 ### 🔹 **The Language of Love (DB Edition)**  
 * **DB** : Collection of data = your ❤️  
 * **DBMS (Database Management System)** : Software that manages databases and allows interaction with the data  
-= the cupid who manages everything 🏹  
+= 🏹 the cupid who manages everything.    
 * **Schema** 🏛️ : Structure describing how data is organized (tables, columns, types)  
 Ex : *Users(id INT, name VARCHAR)*   
 * **Instance** 📸 : The actual data stored in the DB at a given moment.  
@@ -60,9 +60,9 @@ Ex : XML data with nested tags.
 
 ### 🔹 **Relational Databases,** *Structured Love*  
 * Store data in tables (**rows** = records, **columns** = attributes)  
-* Use **SQL** for queries  
-* Relationships defined by **keys**    
-Ex : MySQL, PostgreSQL, Oracle  
+* Use **SQL** for queries.  
+* Relationships defined by **keys**.    
+Ex : MySQL, PostgreSQL, Oracle.  
 Query : `SELECT name FROM soulmate WHERE age > 24;`  
 
 ### 🔹 **NoSQL Databases,** *Free Love*  
@@ -75,8 +75,8 @@ Designed for flexible, high-scale storage.
 ### 🔹 **NewSQL & Distributed Databases,** *Technical Polyamory*  
 Combine SQL structure with NoSQL scalability.  
 Designed for distributed systems (multiple servers)  
-Ex : Google Spanner, CockroachDB  
-     They allow you to run SQL queries **worldwide** across data centers
+Ex : Google Spanner, CockroachDB.  
+     They allow you to run SQL queries **worldwide** across data centers.
 
 ### 🔹 **Embedded Databases,** *Love to-go*  
 Small DBs built into apps, no external server.  
@@ -96,14 +96,14 @@ Ex : AWS RDS, Azure SQL Database.
 
 ### 🔹 **Definition and Roles of a DBMS (Database Management Systems)**  
 Software that manages databases, allowing : **Storage, retrieval, modification, administration** (security, backups)    
-Ex : MySQL DBMS manages the MySQL database  
+Ex : MySQL DBMS manages the MySQL database.  
 
 ### 🔹 **Main Components of a DBMS**
 * **Storage Engine** 🏡 where the data lives.  
 * **Query Processor** : Understands and executes SQL.  
 * **Transaction Manager** : Ensures ACID properties.  
 * **Metadata Manager** : Manages schema definitions.  
-Ex : When you `SELECT * FROM soulmates`, the query processor optimizes how to fetch rows
+Ex : When you `SELECT * FROM soulmates`, the query processor optimizes how to fetch rows.
 
 ### 🔹 **Types of DBMS**
 * **Centralized** : All data in one place (small apps)  
@@ -144,7 +144,7 @@ A DBMS provides mechanisms to keep data safe from unauthorized access.
 Failures can happen. A DBMS must be able to **restore lost or corrupted data**.  
 - **Backup** : Creates periodic copies of the DB.  
 - **Recovery** : Restores the DB from the last valid backup.  
-**Ex** : If a server fails overnight, the DBMS reloads the most recent backup to prevent permanent data loss.
+Ex : If a server fails overnight, the DBMS reloads the most recent backup to prevent permanent data loss.
 
 
 ### 🔹 **Popular DBMS Players** 🏆  
