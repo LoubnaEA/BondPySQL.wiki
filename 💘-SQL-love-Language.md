@@ -7,10 +7,10 @@ Each DBMS has its accent : **💨 MySQL**, sweet and fast, **🎨 PostgreSQL**, 
 Despite differences, the core language, **SQL**, is universal 
 
 ## 3.2 **DDL** (Data Definition Language), Tables & Constraints
-🔹️ **CREATE**, making new TABLEs, INDEXes, VIEWs = building a nest 🏡  
-🔹️ **ALTER**, tweaking the setup as interest evolves = adapting as love grows 🌱  
-🔹️ **DROP**, sometimes, breaking up cleanly = breaking up 💔  
-🔹️ Defining CONSTRAINTs, setting boundaries to keep things healthy = healthy boundaries 🚧  
+🔹️ **CREATE**, making new TABLEs, INDEXes, VIEWs = *building a nest* 🏡  
+🔹️ **ALTER**, tweaking the setup as interest evolves = *adapting as love grows* 🌱  
+🔹️ **DROP**, sometimes, breaking up cleanly = *breaking up* 💔  
+🔹️ Defining CONSTRAINTs, setting boundaries to keep things healthy = *healthy boundaries* 🚧  
 
 ```sql
 -- Creating the soulmate table with classic romance constraints
