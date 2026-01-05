@@ -1,10 +1,14 @@
 
 ## 3.1 **Introduction**   
 SQL (**Structured Query Language**) is a programming language used to interact with relational DBs 💌  
-Developed in the 1970s to help people communicate with data in a clear, structured way  
+Developed in the 1970s to help people communicate with data in a clear, structured way.  
    
-Each DBMS has its accent : **💨 MySQL**, sweet and fast, **🎨 PostgreSQL**, elegant and precise, **🏛️ SQL Server**, classic and strong    
-Despite differences, the core language, **SQL**, is universal 
+Each DBMS has its *accent* :    
+- **MySQL**, sweet and fast,  
+- **PostgreSQL**, elegant and precise,   
+- **SQL Server**, classic and strong.         
+
+Despite differences, the core language, **SQL**, is universal. 
 
 ## 3.2 **DDL** (Data Definition Language), Tables & Constraints
 🔹️ **CREATE**, making new TABLEs, INDEXes, VIEWs = *building a nest* 🏡  
@@ -44,7 +48,7 @@ DROP COLUMN IF EXISTS punctuality;
 
 ## 3.3 DML (Data Manipulation Language), Flirting with data 🚬🍷  
 
-🔹️ **SELECT**, asking for what you want
+🔹️ **SELECT**, *asking for what you want*
 
 ```sql
 -- Looking for a soulmate with high income, green eyes, tall… but kindness ?
@@ -72,20 +76,20 @@ WHERE height_cm >= 185
 ORDER BY punctuality ASC;   -- Better be late, but looking good !
 
 ```
-🔹️ **INSERT**, welcoming someone new (or data rows) 🌟  
+🔹️ **INSERT**, *welcoming someone new* (or data rows) 🌟  
 ```sql
 -- INSERT: Adding a new “perfect but emotionally unavailable” candidate
 INSERT INTO soulmate (name, income_eur, eye_color, height_cm, kindness, commitment_level)
 VALUES ('Leonardo', 300000, 'blue', 185, 2, 3);
 ```
-🔹️ **UPDATE**, changing details as feelings grow 🌸 
+🔹️ **UPDATE**, *changing details as feelings grow* 🌸 
 ```sql
 -- Update sarcasm for low commitment folks
 UPDATE soulmate
 SET sarcasm_level = sarcasm_level + 3
 WHERE commitment_level < 4;
 ```
-🔹️ **DELETE**, letting go 🕊️  
+🔹️ **DELETE**, *letting go* 🕊️  
 ```sql
 -- Delete serial ghosters who never apologize
 DELETE FROM soulmate
@@ -119,7 +123,7 @@ UPDATE soulmate
 SET commitment_level = 8
 WHERE name = 'Rudolph';
 
--- 😤 They ghosted again : rollback the upgrade !
+-- 😤 *They ghosted again* : rollback the upgrade !
 ROLLBACK;
 
 -- Start fresh and commit a new honest commitment
